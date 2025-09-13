@@ -1,0 +1,6 @@
+to think about: 
+- CPUSWAP should probably be 1, otherwise we're just doing twice the work right?
+- when 2 instances are trying to both write to the same outbuffer coordinate, that is serial. can we fix that? do we need to?
+    - maybe use barriers for this
+- most instances can be discarded?
+- render time goes down hugely when there are more pixels on the screen - how can we fix this?
